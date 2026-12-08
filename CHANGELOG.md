@@ -1,4 +1,7 @@
 ## Changelog
+# 0.3.5
+- Update deps
+
 # 0.3.4
 - Update nimble_options
 
